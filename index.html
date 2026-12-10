@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serife Sicim – CV</title>
+<meta name="claude:search" content="Personal CV website in French, English and Turkish for an administrative and accounting assistant. Dark page with gold accents and black pearls that lightens as you scroll, with sections for strengths, experience, volunteering, education and skills, and a contact window. A resume site or online portfolio.">
+<meta name="description" content="CV de Serife Sicim – Assistante administrative et comptable, bilingue turc-français.">
+<meta name="theme-color" content="#050608">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+  :root{
+    --gold:#e7c27d; --gold-2:#f3dcae; --gold-deep:#7a5718;
+    --d-text:#eef1f5; --d-muted:#9ea9b8; --d-card:rgba(255,255,255,.045); --d-line:rgba(255,255,255,.10);
+    --l-text:#11151c; --l-muted:#566170; --l-line:#e2e5ea;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px;background:#050608}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.6;font-size:16px;color:var(--d-text);background:#f6f4ef}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Navigation ---------- */
+  nav.top{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .3s,box-shadow .3s}
+  nav.top.scrolled{background:rgba(6,8,12,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+  nav.top .wrap{display:flex;align-items:center;gap:24px;height:72px}
+  .logo{font-weight:700;letter-spacing:.04em;text-decoration:none;color:#fff;font-size:18px;display:flex;align-items:center;gap:10px}
+  .pearl-s{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 6%,#6b7380 18%,#14171d 60%,#000 100%);box-shadow:0 0 12px rgba(231,194,125,.45)}
+  .logo span{color:var(--gold);font-weight:400}
+  .links{display:flex;gap:22px;margin-left:auto}
+  .links a{text-decoration:none;font-size:14px;color:rgba(255,255,255,.72);transition:color .2s}
+  .links a:hover{color:var(--gold-2)}
+  .lang{display:flex;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px}
+  .lang button{border:0;background:transparent;color:rgba(255,255,255,.7);font:600 13px/1 "Segoe UI",Arial,sans-serif;padding:8px 12px;border-radius:999px;cursor:pointer;letter-spacing:.06em;transition:background .2s,color .2s}
+  .lang button:hover{color:#fff}
+  .lang button[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold),#c99a4a);color:#111}
+  button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* ---------- Hero (le plus sombre) ---------- */
+  header.hero{position:relative;overflow:hidden;background:#050608;padding:170px 0 130px;min-height:92vh;display:flex;align-items:center}
+  header.hero::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(700px 420px at 80% 20%,rgba(231,194,125,.16),transparent 65%),
+      radial-gradient(600px 400px at 10% 90%,rgba(56,120,140,.18),transparent 65%);pointer-events:none}
+  .gridlines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);pointer-events:none}
+  .pearl{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 4%,#8a93a1 12%,#2a2f38 38%,#0a0b0e 70%,#000 100%);box-shadow:0 30px 60px -10px rgba(0,0,0,.8),0 0 80px rgba(231,194,125,.12),inset -10px -14px 30px rgba(231,194,125,.10);pointer-events:none}
+  .p1{width:210px;height:210px;right:9%;top:24%;animation:float 9s ease-in-out infinite}
+  .p2{width:90px;height:90px;right:27%;top:62%;animation:float 7s ease-in-out infinite reverse}
+  .p3{width:46px;height:46px;right:6%;top:70%;animation:float 6s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-16px)}}
+  .hero .wrap{position:relative;z-index:2;width:100%}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:22px;padding:7px 14px;border:1px solid rgba(231,194,125,.3);border-radius:999px;background:rgba(231,194,125,.06)}
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18)}
+  h1{font-size:clamp(46px,8.5vw,96px);font-weight:300;line-height:1;letter-spacing:-.02em;color:#fff}
+  h1 b{font-weight:800;background:linear-gradient(100deg,#fff 10%,var(--gold-2) 55%,var(--gold) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{font-size:clamp(19px,2.6vw,26px);font-weight:600;color:var(--d-text);margin-top:18px}
+  .pitch{max-width:640px;margin-top:20px;color:var(--d-muted);font-size:17px}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:600 15px/1 "Segoe UI",Arial,sans-serif;padding:16px 26px;border-radius:999px;cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .18s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.gold{background:linear-gradient(135deg,var(--gold-2),var(--gold) 50%,#c99a4a);color:#14100a;box-shadow:0 12px 34px -10px rgba(231,194,125,.6)}
+  .btn.gold:hover{box-shadow:0 16px 40px -8px rgba(231,194,125,.75)}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.25)}
+  .btn.ghost:hover{background:rgba(255,255,255,.06)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .chip{font-size:13.5px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);color:#cfd6df}
+  .scroll-hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:24px;height:38px;border:2px solid rgba(255,255,255,.25);border-radius:14px;z-index:2}
+  .scroll-hint::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:wheel 1.8s infinite}
+  @keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+  /* ---------- Sections : du plus sombre au plus clair ---------- */
+  section{padding:96px 0;position:relative}
+  #atouts{background:linear-gradient(#050608,#0b0e14)}
+  #experience{background:linear-gradient(#0b0e14,#131925)}
+  #engagement{background:linear-gradient(#131925,#232c3b)}
+  #formation{background:linear-gradient(#232c3b,#7d8796)}
+  #competences{background:linear-gradient(#7d8796,#dfe3e8)}
+  #contact{background:linear-gradient(#dfe3e8,#f6f4ef);padding-bottom:40px}
+  footer{background:#f6f4ef;color:var(--l-muted);text-align:center;font-size:14px;padding:28px 0 44px}
+
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:40px}
+  .num{font-size:14px;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+  h2{font-size:clamp(28px,4vw,42px);font-weight:700;letter-spacing:-.015em;color:#fff}
+  #competences h2{color:var(--l-text)} #competences .num{color:#3b2c0b}
+
+  /* Atouts */
+  .assets{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .asset{background:var(--d-card);border:1px solid var(--d-line);border-radius:var(--radius);padding:26px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+  .asset::after{content:"";position:absolute;inset:auto -40% -60% auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(rgba(231,194,125,.12),transparent 70%);opacity:0;transition:opacity .3s}
+  .asset:hover{transform:translateY(-6px);border-color:rgba(231,194,125,.35)}
+  .asset:hover::after{opacity:1}
+  .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:17px;color:var(--gold);background:rgba(231,194,125,.08);border:1px solid rgba(231,194,125,.25);margin-bottom:16px}
+  .asset h3{font-size:17px;color:#fff;margin-bottom:8px}
+  .asset p{font-size:14.5px;color:var(--d-muted)}
+
+  /* Parcours */
+  .timeline{position:relative;padding-left:36px}
+  .timeline::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),rgba(231,194,125,.08))}
+  .entry{position:relative;background:var(--d-card);border:1px solid var(--d-line);border-radius:var(--radius);padding:26px 28px;margin-bottom:18px;transition:border-color .25s,transform .25s}
+  .entry:hover{border-color:rgba(231,194,125,.3);transform:translateX(4px)}
+  .entry::before{content:"";position:absolute;left:-33px;top:30px;width:14px;height:14px;border-radius:50%;background:#050608;border:3px solid var(--gold);box-shadow:0 0 14px rgba(231,194,125,.5)}
+  .entry .head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+  .entry h3{font-size:19px;color:#fff}
+  .date{font-size:13px;font-weight:700;color:var(--gold);background:rgba(231,194,125,.1);border:1px solid rgba(231,194,125,.22);padding:4px 12px;border-radius:999px;white-space:nowrap}
+  .org{color:var(--d-muted);font-size:15px;margin:4px 0 12px}
+  .entry ul{padding-left:20px;color:#dde2e9}
+  .entry li{margin-bottom:5px;font-size:15.5px}
+  .entry li::marker{color:var(--gold)}
+  .entry.star{border-color:rgba(231,194,125,.4);background:linear-gradient(135deg,rgba(231,194,125,.09),rgba(255,255,255,.03))}
+  .ig{display:inline-flex;align-items:center;gap:10px;margin-top:14px;text-decoration:none;font-size:14.5px;color:#fff;padding:10px 16px;border-radius:999px;border:1px solid rgba(231,194,125,.35);background:rgba(231,194,125,.06);transition:background .2s,border-color .2s}
+  .ig:hover{background:rgba(231,194,125,.14);border-color:var(--gold)}
+  .ig b{color:var(--gold-2)}
+  .ig-ico{width:18px;height:18px;border-radius:6px;background:linear-gradient(45deg,#f9ce34,#ee2a7b 55%,#6228d7);position:relative}
+  .ig-ico::after{content:"";position:absolute;inset:4px;border:2px solid #fff;border-radius:50%}
+  .badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#14100a;background:linear-gradient(135deg,var(--gold-2),var(--gold));padding:4px 11px;border-radius:999px;margin-bottom:12px}
+
+  /* Formation : cartes claires sur fond qui s'éclaircit */
+  #formation .entry{background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.6);box-shadow:0 18px 40px -20px rgba(0,0,0,.5)}
+  #formation .entry h3{color:var(--l-text)}
+  #formation .org{color:var(--l-muted);margin-bottom:0}
+  #formation .date{color:var(--gold-deep);background:#f6ecd8;border-color:#ead6ad}
+  #formation .entry::before{background:#fff}
+
+  /* Compétences (clair) */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .panel{background:#fff;border-radius:var(--radius);padding:30px;color:var(--l-text);box-shadow:0 24px 50px -26px rgba(15,20,30,.45)}
+  .panel h3{font-size:18px;margin-bottom:20px}
+  .lg{margin-bottom:17px}
+  .lg .row{display:flex;justify-content:space-between;font-weight:600}
+  .lg .row .lvl{font-weight:400;color:var(--l-muted);font-size:14px}
+  .bar{height:8px;background:#eceef2;border-radius:99px;margin-top:7px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#1a1d24,#8c6420 60%,var(--gold));border-radius:99px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tag{font-size:14.5px;padding:7px 14px;border-radius:10px;border:1px solid var(--l-line);background:#f7f8fa}
+  .tag.hi{background:#14171d;color:var(--gold-2);border-color:#14171d;font-weight:600}
+  .quals{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:9px 16px}
+  .quals div{display:flex;gap:10px;align-items:center;font-size:15px}
+  .quals div::before{content:"✦";color:#b0843a}
+
+  /* Contact (bloc sombre sur fond clair) */
+  .contact{background:radial-gradient(500px 300px at 90% 0%,rgba(231,194,125,.18),transparent 70%),#0a0c10;color:#fff;border-radius:28px;padding:60px;display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+  .contact p{color:var(--d-muted);margin:14px 0 26px}
+  .clist{display:grid;gap:12px}
+  .citem{display:flex;gap:14px;align-items:center;text-decoration:none;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:15px 18px;border-radius:14px;font-size:15px;transition:border-color .2s,background .2s}
+  a.citem:hover{border-color:rgba(231,194,125,.45);background:rgba(231,194,125,.06)}
+  .citem b{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);min-width:84px}
+
+  /* ---------- Fenêtre « Me contacter » ---------- */
+  dialog{margin:auto;border:1px solid rgba(231,194,125,.3);border-radius:24px;padding:0;width:min(520px,calc(100% - 32px));background:#0b0d12;color:#fff;box-shadow:0 40px 100px rgba(0,0,0,.7)}
+  dialog::backdrop{background:rgba(3,4,6,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  dialog[open]{animation:pop .25s ease}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+  .dlg-in{padding:30px}
+  .dlg-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
+  .dlg-head h3{font-size:24px}
+  .dlg-head p{color:var(--d-muted);font-size:14.5px;margin-top:4px}
+  .x{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff;width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:18px;line-height:1;flex:none}
+  .x:hover{border-color:var(--gold)}
+  .drow{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.04);margin-bottom:10px}
+  .drow .lbl{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .drow .val{font-size:16px;font-weight:600;word-break:break-all}
+  .drow .txt{flex:1;min-width:0}
+  .mini{border:1px solid rgba(255,255,255,.16);background:transparent;color:#fff;font:600 13px/1 "Segoe UI",Arial,sans-serif;padding:9px 12px;border-radius:10px;cursor:pointer;text-decoration:none;white-space:nowrap}
+  .mini:hover{border-color:var(--gold);color:var(--gold-2)}
+  .mini.solid{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#14100a;border:0}
+  .mini.solid:hover{color:#14100a;filter:brightness(1.05)}
+
+  /* ---------- Apparitions ---------- */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.pearl,.scroll-hint::after{animation:none}.bar i{transition:none}dialog[open]{animation:none}}
+
+  @media (max-width:960px){.assets{grid-template-columns:1fr 1fr}.links{display:none}.lang{margin-left:auto}.contact{grid-template-columns:1fr;padding:38px}.p1{width:140px;height:140px;right:-30px;top:16%}.p2{display:none}}
+  @media (max-width:640px){.assets,.grid2,.quals{grid-template-columns:1fr}header.hero{padding:130px 0 100px;min-height:auto}section{padding:72px 0}.entry{padding:20px}.contact{padding:28px}.p3{display:none}.drow{flex-wrap:wrap}.drow .txt{flex:1 1 100%}.drow .val{word-break:normal}.dlg-in{padding:22px}.scroll-hint{display:none}}
+  @media print{nav.top,.pearl,.scroll-hint{display:none}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav class="top" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="pearl-s" aria-hidden="true"></span>S. Sicim <span>CV</span></a>
+    <div class="links">
+      <a href="#atouts" data-i="nav_assets"></a>
+      <a href="#experience" data-i="nav_exp"></a>
+      <a href="#engagement" data-i="nav_vol"></a>
+      <a href="#formation" data-i="nav_edu"></a>
+      <a href="#competences" data-i="nav_skills"></a>
+      <a href="#contact" data-i="nav_contact"></a>
+    </div>
+    <div class="lang" role="group" aria-label="Langue / Language / Dil">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="gridlines" aria-hidden="true"></div>
+  <div class="pearl p1" aria-hidden="true"></div>
+  <div class="pearl p2" aria-hidden="true"></div>
+  <div class="pearl p3" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-i="eyebrow"></div>
+    <h1>Serife <b>SICIM</b></h1>
+    <div class="role" data-i="role"></div>
+    <p class="pitch" data-i="pitch"></p>
+    <div class="cta">
+      <button class="btn gold" type="button" data-open-contact data-i="cta_mail"></button>
+      <a class="btn ghost" href="CV_Serife_SICIM.pdf" download data-i="cta_pdf"></a>
+    </div>
+    <div class="chips">
+      <span class="chip" data-i="chip_loc"></span>
+      <span class="chip" data-i="chip_lang"></span>
+      <span class="chip" data-i="chip_permit"></span>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"></div>
+</header>
+
+<section id="atouts">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">01</span><h2 data-i="h_assets"></h2></div>
+    <div class="assets">
+      <div class="asset reveal"><div class="ico">TR</div><h3 data-i="a1_t"></h3><p data-i="a1_p"></p></div>
+      <div class="asset reveal"><div class="ico">€</div><h3 data-i="a2_t"></h3><p data-i="a2_p"></p></div>
+      <div class="asset reveal"><div class="ico">∑</div><h3 data-i="a3_t"></h3><p data-i="a3_p"></p></div>
+      <div class="asset reveal"><div class="ico">&lt;/&gt;</div><h3 data-i="a4_t"></h3><p data-i="a4_p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">02</span><h2 data-i="h_exp"></h2></div>
+    <div class="timeline">
+      <article class="entry reveal">
+        <div class="head"><h3 data-i="e1_t"></h3><span class="date" data-i="e1_d"></span></div>
+        <div class="org" data-i="e1_o"></div>
+        <ul><li data-i="e1_l1"></li><li data-i="e1_l2"></li><li data-i="e1_l3"></li></ul>
+      </article>
+      <article class="entry reveal">
+        <div class="head"><h3 data-i="e2_t"></h3><span class="date" data-i="e2_d"></span></div>
+        <div class="org" data-i="e2_o"></div>
+        <ul><li data-i="e2_l1"></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="engagement">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">03</span><h2 data-i="h_vol"></h2></div>
+    <div class="timeline">
+      <article class="entry star reveal">
+        <span class="badge" data-i="v1_b"></span>
+        <div class="head"><h3 data-i="v1_t"></h3><span class="date" data-i="v1_d"></span></div>
+        <div class="org" data-i="v1_o"></div>
+        <ul><li data-i="v1_l1"></li><li data-i="v1_l2"></li><li data-i="v1_l3"></li><li data-i="v1_l4"></li></ul>
+        <a class="ig" href="https://www.instagram.com/siyahinciler.kgk/" target="_blank" rel="noopener"><span class="ig-ico" aria-hidden="true"></span><span data-i="v1_ig"></span> <b>@siyahinciler.kgk</b> ↗</a>
+      </article>
+      <article class="entry reveal">
+        <div class="head"><h3 data-i="v2_t"></h3></div>
+        <div class="org" data-i="v2_o"></div>
+        <ul><li data-i="v2_l1"></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="formation">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">04</span><h2 data-i="h_edu"></h2></div>
+    <div class="timeline">
+      <article class="entry reveal">
+        <div class="head"><h3 data-i="f1_t"></h3><span class="date">2025 – 2026</span></div>
+        <div class="org" data-i="f1_o"></div>
+      </article>
+      <article class="entry reveal">
+        <div class="head"><h3 data-i="f2_t"></h3><span class="date">2023 – 2025</span></div>
+        <div class="org" data-i="f2_o"></div>
+      </article>
+      <article class="entry reveal">
+        <div class="head"><h3 data-i="f3_t"></h3><span class="date">2023</span></div>
+        <div class="org" data-i="f3_o"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">05</span><h2 data-i="h_skills"></h2></div>
+    <div class="grid2">
+      <div class="panel reveal">
+        <h3 data-i="h_langs"></h3>
+        <div class="lg"><div class="row"><span data-i="l_tr"></span><span class="lvl" data-i="l_tr_n"></span></div><div class="bar"><i data-w="100"></i></div></div>
+        <div class="lg"><div class="row"><span data-i="l_fr"></span><span class="lvl" data-i="l_fr_n"></span></div><div class="bar"><i data-w="100"></i></div></div>
+        <div class="lg"><div class="row"><span data-i="l_en"></span><span class="lvl">B2 – C1</span></div><div class="bar"><i data-w="78"></i></div></div>
+        <div class="lg"><div class="row"><span data-i="l_it"></span><span class="lvl" data-i="l_it_n"></span></div><div class="bar"><i data-w="18"></i></div></div>
+      </div>
+      <div class="panel reveal">
+        <h3 data-i="h_tools"></h3>
+        <div class="tags">
+          <span class="tag hi" data-i="t_excel"></span>
+          <span class="tag hi" data-i="t_quotes"></span>
+          <span class="tag hi" data-i="t_web"></span>
+          <span class="tag" data-i="t_word"></span>
+          <span class="tag" data-i="t_py"></span>
+          <span class="tag" data-i="t_data"></span>
+        </div>
+        <div class="quals">
+          <div data-i="q1"></div><div data-i="q2"></div><div data-i="q3"></div>
+          <div data-i="q4"></div><div data-i="q5"></div><div data-i="q6"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2 data-i="h_contact"></h2>
+        <p data-i="contact_p"></p>
+        <button class="btn gold" type="button" data-open-contact data-i="cta_mail"></button>
+      </div>
+      <div class="clist">
+        <a class="citem" href="mailto:serifescm@gmail.com"><b data-i="c_mail"></b>serifescm@gmail.com</a>
+        <a class="citem" href="tel:+33622077752"><b data-i="c_phone"></b>06 22 07 77 52</a>
+        <div class="citem"><b data-i="c_loc"></b><span data-i="c_loc_v"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer data-i="footer"></footer>
+
+<dialog id="contactDlg" aria-labelledby="dlgTitle">
+  <div class="dlg-in">
+    <div class="dlg-head">
+      <div><h3 id="dlgTitle" data-i="m_title"></h3><p data-i="m_sub"></p></div>
+      <button class="x" type="button" data-close aria-label="Fermer">✕</button>
+    </div>
+    <div class="drow">
+      <div class="txt"><div class="lbl" data-i="c_mail"></div><div class="val">serifescm@gmail.com</div></div>
+      <button class="mini" type="button" data-copy="serifescm@gmail.com" data-i="m_copy"></button>
+      <a class="mini solid" href="mailto:serifescm@gmail.com" data-i="m_mail"></a>
+    </div>
+    <div class="drow">
+      <div class="txt"><div class="lbl" data-i="c_phone"></div><div class="val">06 22 07 77 52</div></div>
+      <button class="mini" type="button" data-copy="06 22 07 77 52" data-i="m_copy"></button>
+      <a class="mini solid" href="tel:+33622077752" data-i="m_call"></a>
+    </div>
+    <div class="drow">
+      <div class="txt"><div class="lbl" data-i="c_loc"></div><div class="val" data-i="c_loc_v"></div></div>
+    </div>
+    <div class="drow">
+      <div class="txt"><div class="lbl" data-i="c_permit"></div><div class="val" data-i="c_permit_v"></div></div>
+    </div>
+    <div class="drow">
+      <div class="txt"><div class="lbl" data-i="c_cv"></div><div class="val" data-i="c_cv_v"></div></div>
+      <a class="mini solid" href="CV_Serife_SICIM.pdf" download>PDF ↓</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const T = {
+fr:{
+  title:"Serife Sicim – CV · Assistante administrative et comptable",
+  nav_assets:"Atouts", nav_exp:"Expérience", nav_vol:"Engagement", nav_edu:"Formation", nav_skills:"Compétences", nav_contact:"Contact",
+  eyebrow:"Disponible · bilingue turc-français",
+  role:"Assistante administrative et comptable",
+  pitch:"À l'aise avec les chiffres et les outils numériques, je tiens déjà la comptabilité d'un groupe associatif et je réalise des devis pour une entreprise familiale du bâtiment. Rigoureuse, organisée et discrète, je souhaite mettre ces qualités au service d'une association et me former à la comptabilité associative.",
+  cta_mail:"Me contacter", cta_pdf:"Télécharger le CV (PDF)",
+  chip_loc:"Limoges → prête à m'installer en Île-de-France", chip_lang:"Turc · Français · Anglais", chip_permit:"Permis B en cours (janvier 2027)",
+  h_assets:"Ce que j'apporte",
+  a1_t:"Bilinguisme turc-français", a1_p:"Je communique naturellement avec les associations, leurs présidents et les partenaires en France comme en Turquie.",
+  a2_t:"Expérience des fonds associatifs", a2_p:"Je suis les fonds récoltés par notre groupe et je les reverse à la mosquée, avec rigueur et transparence.",
+  a3_t:"Rigueur des chiffres", a3_p:"Goût pour les mathématiques, devis de chantiers, vérifications précises.",
+  a4_t:"Culture numérique", a4_p:"Je crée des sites internet : tableurs, logiciels et outils en ligne se prennent en main rapidement.",
+  h_exp:"Expérience",
+  e1_t:"Créatrice de sites internet (indépendante)", e1_d:"Depuis sept. 2026", e1_o:"Limoges · particuliers et commerces de proximité",
+  e1_l1:"Conception et vente de sites, de l'analyse du besoin à la mise en ligne.",
+  e1_l2:"Prospection de commerces de proximité (restauration, boulangerie…).",
+  e1_l3:"Relation client, suivi des demandes et organisation autonome du travail.",
+  e2_t:"Devis – entreprise familiale (bâtiment)", e2_d:"Depuis 2025", e2_o:"Limoges",
+  e2_l1:"Réalisation des devis pour les chantiers.",
+  h_vol:"Engagement associatif",
+  v1_b:"Comptabilité associative", v1_t:"Comptabilité – Siyah İnciler", v1_d:"Depuis 2024", v1_o:"Cofondatrice · branche des jeunes filles (kız kolları) de l'ACTL Fatih Camii",
+  v1_l1:"Tenue de la comptabilité : suivi des fonds récoltés lors des activités.",
+  v1_l2:"Reversement des fonds collectés au profit de la mosquée.",
+  v1_l3:"Organisation des activités et des collectes.", v1_ig:"Voir notre page Instagram", v1_l4:"Gestion du compte Instagram de l'association.",
+  v2_t:"Bénévole – mosquée ACTL Fatih Camii", v2_o:"Association Culturelle Turque de Limoges (ACTL) · membre",
+  v2_l1:"Bénévolat régulier pour la mosquée, notamment lors du Festiculture.",
+  h_edu:"Formation",
+  f1_t:"Études en Licence Informatique", f1_o:"Université de Limoges · Faculté des Sciences et Techniques (La Borie) · programmation Python, algorithmique",
+  f2_t:"Études en Licence LLCER Anglais", f2_o:"Université de Limoges · Faculté des Lettres et Sciences Humaines · anglais, traduction, option italien",
+  f3_t:"Baccalauréat général", f3_o:"Lycée Gay-Lussac, Limoges · spécialités Mathématiques et Physique-Chimie",
+  h_skills:"Compétences", h_langs:"Langues", h_tools:"Outils et qualités",
+  l_tr:"Turc", l_tr_n:"Bilingue", l_fr:"Français", l_fr_n:"Bilingue", l_en:"Anglais", l_it:"Italien", l_it_n:"Notions (A1)",
+  t_excel:"Excel (en formation)", t_py:"Python (bases)", t_quotes:"Réalisation de devis", t_web:"Création de sites internet", t_data:"Gestion de données", t_word:"Traitement de texte",
+  q1:"Rigueur et précision", q2:"Sens de l'organisation", q3:"Discrétion et confidentialité", q4:"Autonomie", q5:"Aisance relationnelle", q6:"Esprit d'équipe",
+  h_contact:"Travaillons ensemble", contact_p:"Je suis prête à m'installer en Île-de-France pour un poste à temps plein. N'hésitez pas à me contacter.",
+  c_phone:"Téléphone", m_title:"Me contacter", m_sub:"Toutes mes coordonnées, en un clic.", m_mail:"Envoyer un e-mail", m_call:"Appeler", m_copy:"Copier", m_copied:"Copié !", m_close:"Fermer", c_permit:"Permis", c_permit_v:"Permis B – examen en janvier 2027", c_cv:"CV", c_cv_v:"Télécharger le PDF", c_mail:"E-mail", c_loc:"Mobilité", c_loc_v:"Limoges → Île-de-France",
+  footer:"© 2026 Serife Sicim · Site réalisé par Serife Sicim"
+},
+en:{
+  title:"Serife Sicim – Resume · Administrative & Accounting Assistant",
+  nav_assets:"Strengths", nav_exp:"Experience", nav_vol:"Volunteering", nav_edu:"Education", nav_skills:"Skills", nav_contact:"Contact",
+  eyebrow:"Available · Turkish-French bilingual",
+  role:"Administrative & Accounting Assistant",
+  pitch:"Comfortable with numbers and digital tools, I already keep the accounts of a community group and prepare quotes for a family construction business. Rigorous, organised and discreet, I want to put these qualities to work for a non-profit organisation and train in non-profit accounting.",
+  cta_mail:"Contact me", cta_pdf:"Download resume (PDF, French)",
+  chip_loc:"Limoges → ready to relocate to the Paris region", chip_lang:"Turkish · French · English", chip_permit:"Driving licence in progress (January 2027)",
+  h_assets:"What I bring",
+  a1_t:"Turkish-French bilingual", a1_p:"I communicate naturally with associations, their presidents and partners in both France and Türkiye.",
+  a2_t:"Handling community funds", a2_p:"I track the funds our group raises and transfer them to the mosque, carefully and transparently.",
+  a3_t:"Good with numbers", a3_p:"Strong in mathematics, construction quotes, careful checking.",
+  a4_t:"Digital skills", a4_p:"I build websites, so I pick up spreadsheets, software and online tools quickly.",
+  h_exp:"Experience",
+  e1_t:"Website creator (freelance)", e1_d:"Since Sept. 2026", e1_o:"Limoges · private clients and local shops",
+  e1_l1:"Designing and selling websites, from understanding the client's needs to going live.",
+  e1_l2:"Prospecting local businesses (restaurants, bakeries…).",
+  e1_l3:"Client relations, request follow-up and independent work organisation.",
+  e2_t:"Quotes – family business (construction)", e2_d:"Since 2025", e2_o:"Limoges",
+  e2_l1:"Preparing quotes for construction projects.",
+  h_vol:"Volunteering",
+  v1_b:"Non-profit accounting", v1_t:"Accounts – Siyah İnciler", v1_d:"Since 2024", v1_o:"Co-founder · young women's branch (kız kolları) of the ACTL Fatih Mosque",
+  v1_l1:"Keeping the accounts: tracking funds raised at events.",
+  v1_l2:"Transferring the funds raised to the mosque.",
+  v1_l3:"Organising activities and fundraising.", v1_ig:"See our Instagram page", v1_l4:"Managing the group's Instagram account.",
+  v2_t:"Volunteer – ACTL Fatih Mosque", v2_o:"Turkish Cultural Association of Limoges (ACTL) · member",
+  v2_l1:"Regular volunteering for the mosque, especially at the Festiculture event.",
+  h_edu:"Education",
+  f1_t:"Undergraduate studies in Computer Science", f1_o:"University of Limoges · Faculty of Science and Technology (La Borie) · Python programming, algorithms",
+  f2_t:"Undergraduate studies in English (LLCER)", f2_o:"University of Limoges · Faculty of Arts and Humanities · English, translation, Italian option",
+  f3_t:"French Baccalauréat (high school diploma)", f3_o:"Lycée Gay-Lussac, Limoges · majors in Mathematics and Physics-Chemistry",
+  h_skills:"Skills", h_langs:"Languages", h_tools:"Tools & qualities",
+  l_tr:"Turkish", l_tr_n:"Bilingual", l_fr:"French", l_fr_n:"Bilingual", l_en:"English", l_it:"Italian", l_it_n:"Beginner (A1)",
+  t_excel:"Excel (in training)", t_py:"Python (basics)", t_quotes:"Preparing quotes", t_web:"Website creation", t_data:"Data management", t_word:"Word processing",
+  q1:"Rigour and accuracy", q2:"Well organised", q3:"Discretion and confidentiality", q4:"Independent", q5:"People skills", q6:"Team player",
+  h_contact:"Let's work together", contact_p:"I am ready to relocate to the Paris region for a full-time position. Feel free to get in touch.",
+  c_phone:"Phone", m_title:"Contact me", m_sub:"All my contact details, in one place.", m_mail:"Send an e-mail", m_call:"Call", m_copy:"Copy", m_copied:"Copied!", m_close:"Close", c_permit:"Licence", c_permit_v:"Driving test in January 2027", c_cv:"Resume", c_cv_v:"Download the PDF (French)", c_mail:"E-mail", c_loc:"Mobility", c_loc_v:"Limoges → Paris region",
+  footer:"© 2026 Serife Sicim · Website made by Serife Sicim"
+},
+tr:{
+  title:"Serife Sicim – Özgeçmiş · İdari İşler ve Muhasebe Asistanı",
+  nav_assets:"Güçlü Yönler", nav_exp:"Deneyim", nav_vol:"Gönüllülük", nav_edu:"Eğitim", nav_skills:"Yetkinlikler", nav_contact:"İletişim",
+  eyebrow:"Çalışmaya hazır · Türkçe-Fransızca iki dilli",
+  role:"İdari İşler ve Muhasebe Asistanı",
+  pitch:"Rakamlarla ve dijital araçlarla aram çok iyi. Bir gençlik grubunun muhasebesini tutuyor, aile inşaat şirketimiz için de fiyat teklifleri hazırlıyorum. Titiz, düzenli ve gizliliğe önem veren biri olarak bu niteliklerimi bir derneğin hizmetine sunmak ve dernek muhasebesi alanında kendimi geliştirmek istiyorum.",
+  cta_mail:"Benimle iletişime geçin", cta_pdf:"Özgeçmişi indir (PDF, Fransızca)",
+  chip_loc:"Limoges → Île-de-France'a taşınmaya hazırım", chip_lang:"Türkçe · Fransızca · İngilizce", chip_permit:"B sınıfı ehliyet süreci devam ediyor (Ocak 2027)",
+  h_assets:"Katkılarım",
+  a1_t:"Türkçe-Fransızca iki dilli", a1_p:"Derneklerle, dernek başkanlarıyla ve Fransa'daki ve Türkiye'deki paydaşlarla rahatça iletişim kurarım.",
+  a2_t:"Dernek fonlarında deneyim", a2_p:"Grubumuzun topladığı fonları takip eder ve titizlik ve şeffaflıkla camiye aktarırım.",
+  a3_t:"Rakamlarda titizlik", a3_p:"Matematiğe yatkınlık, inşaat teklifleri, dikkatli kontrol.",
+  a4_t:"Dijital yetkinlik", a4_p:"Web siteleri tasarlıyorum; tablolar, yazılımlar ve çevrim içi araçları hızla öğrenirim.",
+  h_exp:"Deneyim",
+  e1_t:"Web sitesi tasarımcısı (serbest)", e1_d:"Eylül 2026'dan beri", e1_o:"Limoges · bireysel müşteriler ve yerel esnaf",
+  e1_l1:"İhtiyaç analizinden yayına kadar web sitesi tasarımı ve satışı.",
+  e1_l2:"Yerel esnafa (restoran, fırın…) yönelik müşteri arayışı.",
+  e1_l3:"Müşteri ilişkileri, taleplerin takibi ve işin bağımsız organizasyonu.",
+  e2_t:"Fiyat teklifleri – aile şirketi (inşaat)", e2_d:"2025'ten beri", e2_o:"Limoges",
+  e2_l1:"Şantiyeler için fiyat tekliflerinin hazırlanması.",
+  h_vol:"Dernek ve gönüllülük faaliyetleri",
+  v1_b:"Dernek muhasebesi", v1_t:"Muhasebe – Siyah İnciler", v1_d:"2024'ten beri", v1_o:"Kurucu üye · ACTL Fatih Camii Kız Kolları",
+  v1_l1:"Muhasebenin tutulması: etkinliklerde toplanan fonların takibi.",
+  v1_l2:"Toplanan fonların camiye aktarılması.",
+  v1_l3:"Etkinliklerin ve bağış kampanyalarının düzenlenmesi.", v1_ig:"Instagram sayfamıza göz atın", v1_l4:"Grubun Instagram hesabının yönetimi.",
+  v2_t:"Gönüllü – ACTL Fatih Camii", v2_o:"Limoges Türk Kültür Derneği (ACTL) · üye",
+  v2_l1:"Özellikle Festiculture etkinliğinde olmak üzere camide düzenli gönüllü çalışma.",
+  h_edu:"Eğitim",
+  f1_t:"Bilgisayar Bilimleri lisans eğitimi", f1_o:"Limoges Üniversitesi · Fen ve Teknoloji Fakültesi (La Borie) · Python programlama, algoritma",
+  f2_t:"İngiliz Dili ve Kültürü (LLCER) lisans eğitimi", f2_o:"Limoges Üniversitesi · Edebiyat ve Beşeri Bilimler Fakültesi · İngilizce, çeviri, seçmeli İtalyanca",
+  f3_t:"Fransız lise diploması (Baccalauréat général)", f3_o:"Lycée Gay-Lussac, Limoges · Matematik ve Fizik-Kimya alanları",
+  h_skills:"Yetkinlikler", h_langs:"Diller", h_tools:"Araçlar ve kişisel özellikler",
+  l_tr:"Türkçe", l_tr_n:"İki dilli", l_fr:"Fransızca", l_fr_n:"İki dilli", l_en:"İngilizce", l_it:"İtalyanca", l_it_n:"Başlangıç (A1)",
+  t_excel:"Excel (eğitim sürüyor)", t_py:"Python (temel)", t_quotes:"Fiyat teklifi hazırlama", t_web:"Web sitesi tasarımı", t_data:"Veri yönetimi", t_word:"Kelime işlemci",
+  q1:"Titizlik ve dikkat", q2:"Düzenli çalışma", q3:"Gizliliğe özen", q4:"Bağımsız çalışabilme", q5:"İletişim becerisi", q6:"Takım çalışması",
+  h_contact:"Birlikte çalışalım", contact_p:"Tam zamanlı bir pozisyon için Île-de-France'a taşınmaya hazırım. Benimle iletişime geçmekten çekinmeyin.",
+  c_phone:"Telefon", m_title:"İletişim", m_sub:"Tüm iletişim bilgilerim tek bir yerde.", m_mail:"E-posta gönder", m_call:"Ara", m_copy:"Kopyala", m_copied:"Kopyalandı!", m_close:"Kapat", c_permit:"Ehliyet", c_permit_v:"B sınıfı – sınav Ocak 2027", c_cv:"Özgeçmiş", c_cv_v:"PDF indir (Fransızca)", c_mail:"E-posta", c_loc:"Taşınma", c_loc_v:"Limoges → Île-de-France",
+  footer:"© 2026 Serife Sicim · Bu site Serife Sicim tarafından hazırlanmıştır"
+}};
+let cur="fr";
+function setLang(l){
+  if(!T[l]) l="fr"; cur=l;
+  document.documentElement.lang=l;
+  document.title=T[l].title;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=T[l][el.dataset.i]; if(v!==undefined) el.textContent=v;});
+  document.querySelector("[data-close]").setAttribute("aria-label",T[l].m_close);
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===l));
+  try{localStorage.setItem("cv-lang",l)}catch(e){}
+  try{const u=new URL(location.href); u.searchParams.set("lang",l); history.replaceState(null,"",u)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+let start=new URLSearchParams(location.search).get("lang");
+if(!start){try{start=localStorage.getItem("cv-lang")}catch(e){}}
+if(!start){const n=(navigator.language||"fr").slice(0,2); start=T[n]?n:"fr";}
+setLang(start);
+
+/* Fenêtre de contact */
+const dlg=document.getElementById("contactDlg");
+document.querySelectorAll("[data-open-contact]").forEach(b=>b.addEventListener("click",()=>{
+  if(typeof dlg.showModal==="function") dlg.showModal(); else location.hash="contact";
+}));
+dlg.querySelector("[data-close]").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg) dlg.close();});
+dlg.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.copy);}catch(e){
+    const t=document.createElement("textarea"); t.value=b.dataset.copy; document.body.appendChild(t); t.select();
+    try{document.execCommand("copy")}catch(_){} t.remove();
+  }
+  b.textContent=T[cur].m_copied; setTimeout(()=>{b.textContent=T[cur].m_copy},1600);
+}));
+
+/* Navigation et apparitions */
+const nav=document.getElementById("nav");
+const onScroll=()=>nav.classList.toggle("scrolled",scrollY>40);
+addEventListener("scroll",onScroll,{passive:true}); onScroll();
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return;
+    e.target.classList.add("in");
+    e.target.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%");
+    io.unobserve(e.target);
+  }),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}else{
+  document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"));
+  document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%");
+}
+</script>
+</body>
+</html>
